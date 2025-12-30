@@ -1,0 +1,4 @@
+/* Global placeholder. The original site uses /css/* from public - these are linked via <link> in _app.js */
+html, body, #__next {
+  height: 100%;
+}
